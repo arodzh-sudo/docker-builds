@@ -44,6 +44,7 @@ The licenses of the open-source software that is contained in these Docker image
 | CheckM | GNU GPLv3 | https://github.com/Ecogenomics/CheckM/blob/master/LICENSE |
 | CheckM2 | GNU GPLv3 | https://github.com/chklovski/CheckM2/blob/main/LICENSE |
 | CheckV | MIT | https://bitbucket.org/berkeleylab/checkv/src/master/LICENSE.txt |
+| chopper | MIT | https://github.com/wdecoster/chopper/blob/master/LICENSE |
 | Circlator | GNU GPLv3 | https://github.com/sanger-pathogens/circlator/blob/master/LICENSE |
 | Circos | GNU GPLv3 | https://circos.ca/ |
 | CirculoCov | GNU GPLv3 | https://github.com/erinyoung/CirculoCov/blob/main/LICENSE |
